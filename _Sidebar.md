@@ -1,1 +1,1 @@
-* (menu)[https://github.com/claudiozh/react-calc-imc/wiki/lero]
+* [Menu](https://github.com/claudiozh/react-calc-imc/wiki/lero)
